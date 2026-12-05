@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNEB Help Desk</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>UNEB Candidate Help Desk</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="timetable.html">Timetable</a></li>
+            <li><a href="helpdesk.html">Help Desk</a></li>
+            <li><a href="malpractice.html">Malpractice</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<h2>Submit Your Enquiry</h2>
+
+<form action="#" method="post">
+
+    <label>Full Name:</label>
+    <input type="text" name="fullname" required>
+
+    <br><br>
+
+    <label>Email Address:</label>
+    <input type="email" name="email" required>
+
+    <br><br>
+
+    <label>Telephone:</label>
+    <input type="tel" name="telephone" required>
+
+    <br><br>
+
+    <label>UACE Index Number:</label>
+
+    <!-- Pattern: 2026/ followed by exactly six digits -->
+    <input type="text" name="indexnumber"
+           pattern="2026/[0-9]{6}"
+           placeholder="2026/123456" required>
+
+    <br><br>
+
+    <label>Select District:</label>
+
+    <select name="district" required>
+        <option value="">Choose District</option>
+        <option>Kampala</option>
+        <option>Gulu</option>
+        <option>Mbarara</option>
+        <option>Jinja</option>
+        <option>Wakiso</option>
+    </select>
+
+    <br><br>
+
+    <p>Type of Person:</p>
+
+    <input type="radio" name="person" value="Candidate" required>
+    Candidate
+
+    <input type="radio" name="person" value="Parent">
+    Parent
+
+    <input type="radio" name="person" value="School">
+    School
+
+    <br><br>
+
+    <p>Topic of Enquiry:</p>
+
+    <input type="checkbox" name="topic" value="Timetable">
+    Timetable
+
+    <input type="checkbox" name="topic" value="Results">
+    Results
+
+    <input type="checkbox" name="topic" value="Malpractice">
+    Malpractice
+
+    <input type="checkbox" name="topic" value="Registration">
+    Registration
+
+    <input type="checkbox" name="topic" value="Other">
+    Other
+
+    <br><br>
+
+    <label>Message:</label>
+    <textarea name="message" required></textarea>
+
+    <br><br>
+
+    <button type="submit">Submit Enquiry</button>
+
+</form>
+
+<br>
+
+<a href="https://uneb.ac.ug" target="_blank">
+    <button type="button">UNEB SITE</button>
+</a>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 UNEB Candidate Support Portal</p>
+</footer>
+
+</body>
+</html>
